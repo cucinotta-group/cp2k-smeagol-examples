@@ -4,37 +4,6 @@ from general import parameters as param
 
 """ Plotting of SIESTA+SMEAGOL output VH_AV.dat and RHO_AV.dat """
 
-# cp2k-smeagol-examples/examples/au-capacitor
-# charge_1 = ['0.bulk-RHO_AV.dat'] * 3
-# hartree_1 = ['0.bulk-VH_AV.dat'] * 3
-# charge_2 = ['0.0V-RHO_AV.dat'] * 3
-# hartree_2 = ['0.0V-VH_AV.dat'] * 3
-# charge_3 = ['0.1V-RHO_AV.dat', '0.4V-RHO_AV.dat', '0.4V-RHO_AV.dat']
-# hartree_3 = ['0.1V-VH_AV.dat', '0.4V-VH_AV.dat', '0.4V-VH_AV.dat']
-# labels = ['V=0', 'V=1', 'Bulk']
-# ylim = [-3, 2]
-# plot_dft = True
-# plot_markers = False
-# plot_diff = False
-# plot_diff_multiple = True
-# plot_mirror = True
-# diff_label = ['V=1 - V=0', 'V=4 - V=0', 'V=4 - V=0 weighted double contour']
-# x = 78.4 - 11.2
-# z_bond_length = 2.084
-# z_num = 6
-# z_right = 21.422
-# mid_pos = z_bond_length*(z_num - 1)+(z_right-z_bond_length*(z_num - 1))/2
-# markers = np.array(
-#     [z_bond_length * 0, z_bond_length * 1, z_bond_length * 2, z_bond_length * 3, z_bond_length * 4, z_bond_length * 5,
-#      z_right + z_bond_length * 0, z_right + z_bond_length * 1, z_right + z_bond_length * 2,
-#      z_right + z_bond_length * 3, z_right + z_bond_length * 4, z_right + z_bond_length * 5])
-# diff_color = ['r', 'g', 'b']
-# folder = ['/Volumes/ELEMENTS/Storage/Postdoc/Data/Work/Postdoc/Work/calculations/transport/cp2k-smeagol-examples/examples/au-capacitor/siesta3-smeagol/kpoints-2-2-20_V-1',
-#           '/Volumes/ELEMENTS/Storage/Postdoc/Data/Work/Postdoc/Work/calculations/transport/cp2k-smeagol-examples/examples/au-capacitor/siesta3-smeagol/kpoints-2-2-20_V-4_cores-20']
-# folder = ['/Volumes/ELEMENTS/Storage/Postdoc/Data/Work/Postdoc/Work/calculations/transport/cp2k-smeagol-examples/examples/au-capacitor/siesta1-smeagol/kpoints-2-2-20_V-1_WeightRho-0.5',
-#           '/Volumes/ELEMENTS/Storage/Postdoc/Data/Work/Postdoc/Work/calculations/transport/cp2k-smeagol-examples/examples/au-capacitor/siesta1-smeagol/kpoints-2-2-20_V-4_WeightRho-0.5',
-#           '/Volumes/ELEMENTS/Storage/Postdoc/Data/Work/Postdoc/Work/calculations/transport/cp2k-smeagol-examples/examples/au-capacitor/siesta1-smeagol/kpoints-2-2-20_V-4_double-contour']
-
 # cp2k-smeagol-examples/examples/au-h2
 charge_1 = ['0.bulk-RHO_AV.dat'] * 3
 hartree_1 = ['0.bulk-VH_AV.dat'] * 3
